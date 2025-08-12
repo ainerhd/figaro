@@ -90,7 +90,7 @@ First of all, for `Figaro` to be able to work with audio files other than `wav`,
 
 If everything works out, you're good to go!
 
-### Advanced setup
+### Advanced setup1
 
 The following steps will explain how to use this program with the commonly used voice-chat application `Discord` on Windows:
 
